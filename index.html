@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Crossword Puzzle</title>
+    <link rel="stylesheet" href="crossword.css">
+    <!-- Compiled and minified CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Crossword Puzzle</h1>
+        </div>
+        <div class="controls">
+            <div class="difficulty">
+                <p>Difficulty:</p>
+                <select id="difficulty-dropdown" class="browser-default">
+                    <option value="easy">Easy</option>
+                    <option value="medium">Medium</option>
+                    <option value="hard">Hard</option>
+                </select>
+            </div>
+            <button id="new-puzzle" class="waves-effect waves-light btn light-green lighten-3">New Puzzle</button>
+            <button id="check-answers" class="waves-effect waves-light btn light-green lighten-3">Check Answers</button>
+            <button id="show-solution" class="waves-effect waves-light btn light-green lighten-3">Show Solution</button>
+        </div>
+        <div class="game-area">
+            <div class="grid-container">
+            </div>
+            <div class="clues-container">
+                <div class="across-section">
+                    <h4>Across</h4>
+                    <div id="across-clues"></div>
+                </div>
+                <div class="down-section">
+                    <h4>Down</h4>
+                    <div id="down-clues"></div>
+                </div>
+            </div>
+        </div>
+        <div class="solution">
+            <div id="solution"></div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <script src="words.js"></script>
+    <script src="crossword.js"></script>
+
+</body>
+
+</html>
